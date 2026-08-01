@@ -1,0 +1,17 @@
+# Java / Maven
+api/target/
+*.class
+*.jar
+
+# Python
+scraper/__pycache__/
+scraper/*.pyc
+scraper/.venv/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
